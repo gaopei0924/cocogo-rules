@@ -50,7 +50,7 @@ Cocogo は **[KISS Translator](https://github.com/fishjar/kiss-translator)**（�
 
 GPL-3.0 第 6 条により、Cocogo を受け取った方は対応する完全なソースコードを取得する権利を有します。
 
-> **ソースコードの入手**: Cocogo のコードリポジトリは現在非公開であり、最初の一般公開前に公開へ切り替えます。それまでにソースコードが必要な場合は、本リポジトリのイシューでご連絡ください。
+> **ソースコード**: [github.com/gaopei0924/cocogo](https://github.com/gaopei0924/cocogo)。Chrome ウェブストア版の各バージョンには対応するタグがあります（例：2.1.0 は `cocogo-v2.1.0`）。
 
 ### サイト対応ルール
 

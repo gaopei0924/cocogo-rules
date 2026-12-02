@@ -50,7 +50,7 @@ Cocogo 是衍生作品，改作自 **[KISS Translator](https://github.com/fishja
 
 依 GPL-3.0 第 6 條，取得 Cocogo 的使用者有權取得完整對應原始碼。
 
-> **原始碼取得方式**：Cocogo 的程式碼儲存庫目前為私人儲存庫，將於首次公開發行前轉為公開。在此之前如需取得原始碼，請透過本儲存庫的 issue 聯繫。
+> **原始碼**：[github.com/gaopei0924/cocogo](https://github.com/gaopei0924/cocogo)。Chrome 線上應用程式商店的每個版本都有對應的標籤，例如 2.1.0 是 `cocogo-v2.1.0`。
 
 ### 網站適配規則
 

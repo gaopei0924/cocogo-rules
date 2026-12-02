@@ -50,7 +50,7 @@ Cocogo는 **[KISS Translator](https://github.com/fishjar/kiss-translator)**(저�
 
 GPL-3.0 제6조에 따라, Cocogo를 받은 사람은 이에 대응하는 완전한 소스 코드를 받을 권리가 있습니다.
 
-> **소스 코드 입수 방법**: Cocogo의 코드 저장소는 현재 비공개이며, 최초 공개 배포 전에 공개로 전환할 예정입니다. 그 전에 소스 코드가 필요하시면 이 저장소의 이슈로 문의해 주세요.
+> **소스 코드**: [github.com/gaopei0924/cocogo](https://github.com/gaopei0924/cocogo). Chrome 웹 스토어의 각 버전에는 대응하는 태그가 있습니다(예: 2.1.0은 `cocogo-v2.1.0`).
 
 ### 사이트 적응 규칙
 

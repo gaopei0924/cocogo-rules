@@ -50,7 +50,7 @@ Cocogo is a derivative work of **[KISS Translator](https://github.com/fishjar/ki
 
 Under section 6 of the GPL-3.0, anyone who receives Cocogo is entitled to the complete corresponding source code.
 
-> **Obtaining the source**: Cocogo's code repository is currently private and will be made public before the first public release. Until then, please open an issue in this repository to request the source.
+> **Source code**: [github.com/gaopei0924/cocogo](https://github.com/gaopei0924/cocogo). Every Chrome Web Store release has a matching tag; for example, 2.1.0 is `cocogo-v2.1.0`.
 
 ### Site adaptation rules
 

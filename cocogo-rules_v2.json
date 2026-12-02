@@ -47,8 +47,6 @@
   {
     "ignoreSelector": "table",
     "keepSelector": "b, i",
-    "transStartHook": "({text})=>({text:text.replace(/[\\r\\n]+/g, \"\")})",
-    "injectJs": "document.querySelectorAll('pre').forEach(pre=>pre.innerHTML = pre.innerHTML?.replace(/(?:\\r\\n|\\r|\\n){2,}/g, '<br /><br />'));",
     "pattern": "man7.org"
   },
   {
@@ -60,15 +58,12 @@
   {
     "ignoreSelector": ".notion-inline-code-container",
     "keepSelector": "code, cite, math, .math, a:has(code), span:has(.katex), .notion-inline-code-container",
-    "injectJs": "setTimeout(() => {\n  const originalReactRoot = document.getElementById(\"notion-app\");\n  if (originalReactRoot) {\n    originalReactRoot.style.display = \"none\";\n    const clonedHTML = originalReactRoot.innerHTML;\n    const clonedRoot = document.createElement(\"div\");\n    clonedRoot.id = \"cloned-notion-app\";\n    clonedRoot.innerHTML = clonedHTML;\n    const parent = originalReactRoot.parentNode;\n    parent?.insertBefore(clonedRoot, originalReactRoot.nextSibling);\n  }\n}, 5000);",
     "pattern": "*.notion.site"
   },
   {
-    "injectJs": "document.addEventListener('selectionchange', (e) => {\n  const selection = window.getSelection();\n  if (selection && selection.anchorNode) {\n      const container = selection.anchorNode.parentElement;\n      if (container?.closest('.cooked')) {\n          e.stopPropagation();\n          e.stopImmediatePropagation();\n      }\n  }\n}, true);\n\ndocument.addEventListener('mouseup', (e) => {\n  if (e.target.closest('.cooked')) {\n      e.stopPropagation();\n  }\n}, true);",
     "pattern": "meta.discourse.org"
   },
   {
-    "injectJs": "document.addEventListener('selectionchange', (e) => {\n  const selection = window.getSelection();\n  if (selection && selection.anchorNode) {\n      const container = selection.anchorNode.parentElement;\n      if (container?.closest('.cooked')) {\n          e.stopPropagation();\n          e.stopImmediatePropagation();\n      }\n  }\n}, true);\n\ndocument.addEventListener('mouseup', (e) => {\n  if (e.target.closest('.cooked')) {\n      e.stopPropagation();\n  }\n}, true);",
     "pattern": "discussion.fedoraproject.org"
   },
   {

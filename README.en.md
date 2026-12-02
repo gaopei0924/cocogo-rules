@@ -4,6 +4,8 @@ Bilingual side-by-side reading. The original on one line, the translation on the
 
 Works on web pages, selected text, and video subtitles. Bring your own OpenAI, Claude, Gemini, or DeepL key.
 
+**Privacy policy:** [gaopei0924.github.io/cocogo-rules/privacy.html](https://gaopei0924.github.io/cocogo-rules/privacy.html)
+
 ---
 
 ## What this repository is
@@ -32,9 +34,9 @@ Translations landing in the wrong place, paragraphs skipped, or menus getting tr
 
 ### A note on safety
 
-When Cocogo loads remote subscription rules, it **strips every executable script field** (`injectJs`, `transStartHook`, `transEndHook`) before use.
+The rule files here contain **only selectors and styles — no code**. When Cocogo loads remote subscription rules, it also strips every executable script field (`injectJs`, `transStartHook`, `transEndHook`) before use, and from version 2.1.0 on it never runs code from any rule, including rules you enter yourself.
 
-In practice: even if this rule source were compromised, it could not run code on any page you visit. Only rules you enter locally yourself may carry scripts.
+In practice: even if this rule source were compromised, it could not run code on any page you visit.
 
 ---
 

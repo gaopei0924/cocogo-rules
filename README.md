@@ -4,6 +4,8 @@
 
 支援網頁翻譯、選字翻譯與影片字幕，可自行接上 OpenAI、Claude、Gemini、DeepL 等翻譯服務。
 
+**隱私權政策**：[gaopei0924.github.io/cocogo-rules/privacy.html](https://gaopei0924.github.io/cocogo-rules/privacy.html)
+
 ---
 
 ## 這個儲存庫是什麼
@@ -32,9 +34,9 @@
 
 ### 安全說明
 
-Cocogo 在載入遠端訂閱規則時，會**一律剝除規則中的可執行腳本欄位**（`injectJs`、`transStartHook`、`transEndHook`）。
+這裡的規則檔**只有選擇器與樣式，不含任何程式碼**。Cocogo 載入遠端訂閱規則時，也會先剝除規則中的可執行腳本欄位（`injectJs`、`transStartHook`、`transEndHook`）；2.1.0 起的版本更是完全不執行規則裡的程式碼，連你自己在本機輸入的規則也一樣。
 
-這代表：即使規則來源被入侵，也無法透過規則在你造訪的網頁上執行任何程式碼。只有你自己在本機手動輸入的規則才能攜帶腳本。
+這代表：即使規則來源被入侵，也無法透過規則在你造訪的網頁上執行任何程式碼。
 
 ---
 

@@ -146,7 +146,7 @@ footer { color: var(--muted); font-size: .9rem; margin-top: 48px; border-top: 1p
 
 <header>
   <h1>Cocogo 隱私權政策 <span class="en" lang="en">Cocogo Privacy Policy</span></h1>
-  <p class="meta">生效日期：2026 年 12 月 2 日 <span lang="en">／ Effective date: December 2, 2026</span></p>
+  <p class="meta">生效日期：2026 年 12 月 6 日 <span lang="en">／ Effective date: December 6, 2026</span></p>
   <nav class="langnav" aria-label="語言 / Language">
     <a href="#zh">繁體中文</a>
     <a href="#en" lang="en">English version</a>
@@ -172,7 +172,7 @@ footer { color: var(--muted); font-size: .9rem; margin-top: 48px; border-top: 1p
 <h3 id="zh-1">1. 我們是誰</h3>
 <p>Cocogo 是一款 Chrome 擴充功能，由個人開發者 gaopei0924 製作與維護。它的用途是在瀏覽器裡以雙語對照閱讀外文：原文一行、譯文一行，預設翻成繁體中文（台灣），可用於一般網頁與網頁版電子書閱讀器。</p>
 <p>Cocogo 以 fishjar 開發的開源專案 KISS Translator 為基礎修改而成，依 GNU 通用公共授權條款第 3 版（GPL-3.0）發布。本政策由 Cocogo 的開發者負責，只適用於 Cocogo，不代表 KISS Translator 的原作者。</p>
-<p>本政策中的「我們」或「開發者」指 gaopei0924；「翻譯服務」指 Cocogo 用來翻譯或查詢的線上翻譯、AI 或字典服務。本政策依 Cocogo 2.1.0 版的實際行為撰寫。</p>
+<p>本政策中的「我們」或「開發者」指 gaopei0924；「翻譯服務」指 Cocogo 用來翻譯或查詢的線上翻譯、AI 或字典服務。本政策依 Cocogo 2.2.2 版的實際行為撰寫；和 2.1.0 版不同的地方會在該處註明。</p>
 
 <h3 id="zh-2">2. Cocogo 在網頁上讀取什麼、什麼時候讀取</h3>
 <p>為了讓你隨時可以開始翻譯，Cocogo 會在你開啟的每個網頁上執行，也包括網頁裡的框架（iframe）。以下這些讀取都只在你的瀏覽器裡進行，本身不會把任何資料送出去：</p>
@@ -190,7 +190,7 @@ footer { color: var(--muted); font-size: .9rem; margin-top: 48px; border-top: 1p
 <h3 id="zh-3">3. 什麼時候會把文字送出去</h3>
 <p>依預設設定，網頁上的文字只有在下列情況才會送到翻譯服務：</p>
 <ol>
-  <li><strong>整頁翻譯</strong>：你按下網頁上的懸浮按鈕、Alt+Q、工具列的 Cocogo 按鈕、右鍵選單，或用雙指輕點開啟翻譯之後。整頁翻譯預設是關閉的；開啟後，Cocogo 會隨著你捲動，把快要出現在畫面上的段落陸續送出。</li>
+  <li><strong>整頁翻譯</strong>：你按下網頁上的懸浮按鈕、Alt+Q、工具列的 Cocogo 按鈕、右鍵選單，或用雙指輕點開啟翻譯之後。整頁翻譯預設是關閉的；開啟後，Cocogo 會隨著你捲動，把快要出現在畫面上的段落陸續送出。在 Kobo 網頁閱讀器裡，2.2.2 版起還會照閱讀順序，先送出下一頁左右的段落（最多約一個畫面），讓你翻頁時譯文已經在；就算你停下來不往下讀，這些段落也已經送出。</li>
   <li><strong>選字翻譯</strong>：你選取文字，再按下翻譯按鈕時。</li>
   <li><strong>懸停翻譯</strong>：你按住左邊的 Ctrl 鍵並把滑鼠移到段落上時。如果你在設定中拿掉 Ctrl 這個條件，滑鼠停在段落上就會翻譯。</li>
   <li><strong>輸入框翻譯</strong>：你在輸入框中按 Alt+I 時，會送出該輸入框裡的文字。只有文字欄位、多行輸入框與可編輯區域會送出；密碼、數字、日期、唯讀與停用的欄位一律不送。沒有填金鑰時，輸入框翻譯不會送出，也不會改用 Google。</li>
@@ -338,7 +338,7 @@ footer { color: var(--muted); font-size: .9rem; margin-top: 48px; border-top: 1p
 <p>開發者在 GitHub Pages（<code>gaopei0924.github.io/cocogo-rules</code>）放了公開的靜態檔案，Cocogo 會在下列時候下載：</p>
 <ul>
   <li><strong>訂閱規則清單</strong>（預設是三份 JSON 檔；你自己加入的訂閱網址也會一起下載，每次都會全部下載）：安裝時；更新 Cocogo 或更新 Chrome 時，以及瀏覽器啟動時（這兩種情況都要距離上次下載超過 24 小時）；開啟網頁時本機還沒有規則副本時；你在設定頁按下同步規則時。你自己加入的訂閱網址，連線的是該網址的伺服器，不是 GitHub（見 4.2）。</li>
-  <li><strong>版本檢查</strong>（<code>version.txt</code>）：每次開啟 Cocogo 設定頁時。網址只附上時間戳記，用來避免讀到舊的快取檔案。</li>
+  <li><strong>版本檢查</strong>（<code>version.txt</code>）：每次開啟 Cocogo 設定頁時。網址只附上時間戳記，用來避免讀到舊的快取檔案。2.2.2 版起，從 Chrome 線上應用程式商店安裝的 Cocogo 由 Chrome 自動更新，不再讀取這個檔案；只有你自己用「載入未封裝項目」安裝的才會讀取。</li>
   <li><strong>說明文件</strong>：開啟設定中的「關於」頁時，從 <code>raw.githubusercontent.com</code> 下載 README 文件。</li>
 </ul>
 <p>這些都是一般的檔案下載，不包含網頁內容、識別碼或 Cookie。GitHub 會依它自己的<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">隱私權聲明</a>處理連線紀錄（例如 IP 位址與 User-Agent），開發者拿不到這些紀錄。</p>
@@ -356,7 +356,7 @@ footer { color: var(--muted); font-size: .9rem; margin-top: 48px; border-top: 1p
     <tr><td>同步設定</td><td>同步網址、帳號、同步金鑰與加密密碼（沒有另外加密）、同步時間</td><td>直到你修改，或移除擴充功能</td></tr>
     <tr><td>生字本</td><td>你收藏的單字</td><td>直到你刪除，或移除擴充功能</td></tr>
     <tr><td>介面狀態</td><td>懸浮按鈕、翻譯框、獨立翻譯視窗的位置與大小，以及提示是否看過等</td><td>直到你移除擴充功能</td></tr>
-    <tr><td>翻譯快取</td><td>原文與譯文（快取的索引本身就包含原文，以及網頁描述或 YouTube 影片說明的前 50 個字元）、字幕譯文（開啟「AI智慧斷句」時，索引包含 YouTube 影片 ID）、字典、單字建議、語言偵測結果，以及 AI 產生的影片摘要（開啟「增強智慧上下文」時，以影片 ID 為索引）。因此快取也會留下你翻譯過哪些網頁與影片的線索</td><td>寫入 7 天後過期：過期的項目在下次讀到時刪除，瀏覽器啟動與 Cocogo 更新時也會整批刪除。你也可以隨時清除快取、在「基本設定」把「是否清除快取」設成「重新啟動瀏覽器時清除快取」，或移除擴充功能</td></tr>
+    <tr><td>翻譯快取</td><td>原文與譯文（快取的索引本身就包含原文，以及網頁描述或 YouTube 影片說明的前 50 個字元）、字幕譯文（開啟「AI智慧斷句」時，索引包含 YouTube 影片 ID）、字典、單字建議、語言偵測結果，以及 AI 產生的影片摘要（開啟「增強智慧上下文」時，以影片 ID 為索引）。因此快取也會留下你翻譯過哪些網頁與影片的線索</td><td>寫入 7 天後過期：過期的項目在下次讀到時刪除，瀏覽器啟動與 Cocogo 更新時也會整批刪除。你也可以隨時清除快取、在「基本設定」的「進階設定（一般不用改）」裡把「翻譯快取（保留 7 天）」設成「關閉瀏覽器時清除」（2.1.0 版的名稱是「是否清除快取」與「重新啟動瀏覽器時清除快取」），或移除擴充功能</td></tr>
     <tr><td>升級前的設定備份</td><td>只有從舊版設定格式升級的使用者才有，包含金鑰</td><td>直到你移除擴充功能</td></tr>
   </tbody>
 </table>
@@ -432,7 +432,7 @@ footer { color: var(--muted); font-size: .9rem; margin-top: 48px; border-top: 1p
 <!-- ============================== English ============================== -->
 <section id="en" lang="en">
 <h2 class="part">English</h2>
-<p class="meta">Effective date: December 2, 2026. <a href="#zh" lang="zh-Hant-TW">繁體中文版</a></p>
+<p class="meta">Effective date: December 6, 2026. <a href="#zh" lang="zh-Hant-TW">繁體中文版</a></p>
 
 <div class="summary" role="note">
   <h3>Summary</h3>
@@ -449,7 +449,7 @@ footer { color: var(--muted); font-size: .9rem; margin-top: 48px; border-top: 1p
 <h3 id="en-1">1. Who we are</h3>
 <p>Cocogo is a Chrome extension made and maintained by gaopei0924, an individual developer. It lets you read foreign-language text in the browser side by side with its translation: one original line, then one translated line, in Traditional Chinese (Taiwan) by default. It works on ordinary web pages and in web-based e-book readers.</p>
 <p>Cocogo is a modified version of KISS Translator, an open-source project by fishjar, and is released under the GNU General Public License version 3 (GPL-3.0). The Cocogo developer is responsible for this policy. It applies only to Cocogo and does not speak for the author of KISS Translator.</p>
-<p>In this policy, "we" and "the developer" mean gaopei0924, and "translation service" means an online translation, AI or dictionary service that Cocogo uses. This policy describes how Cocogo version 2.1.0 actually behaves.</p>
+<p>In this policy, "we" and "the developer" mean gaopei0924, and "translation service" means an online translation, AI or dictionary service that Cocogo uses. This policy describes how Cocogo version 2.2.2 actually behaves; where version 2.1.0 differs, this is noted.</p>
 
 <h3 id="en-2">2. What Cocogo reads on web pages, and when</h3>
 <p>So that you can start translating at any time, Cocogo runs on every page you open, including frames (iframes) inside pages. The reading below happens only inside your browser and by itself sends nothing anywhere:</p>
@@ -467,7 +467,7 @@ footer { color: var(--muted); font-size: .9rem; margin-top: 48px; border-top: 1p
 <h3 id="en-3">3. When text is sent</h3>
 <p>With the default settings, text from a page is sent to a translation service only in these cases:</p>
 <ol>
-  <li><strong>Whole-page translation</strong>: after you turn it on with the floating button on the page, Alt+Q, the Cocogo toolbar button, the right-click menu or a two-finger tap. Whole-page translation is off by default. Once it is on, Cocogo sends paragraphs as they are about to scroll into view.</li>
+  <li><strong>Whole-page translation</strong>: after you turn it on with the floating button on the page, Alt+Q, the Cocogo toolbar button, the right-click menu or a two-finger tap. Whole-page translation is off by default. Once it is on, Cocogo sends paragraphs as they are about to scroll into view. In the Kobo web reader, starting with version 2.2.2, it also sends the paragraphs of roughly the next page in reading order (at most about one screen), so the translation is ready when you turn the page; these paragraphs are sent even if you stop reading.</li>
   <li><strong>Selection translation</strong>: when you select text and click the translate button.</li>
   <li><strong>Hover translation</strong>: when you hold the left Ctrl key and point at a paragraph. If you remove the Ctrl requirement in settings, pointing at a paragraph is enough.</li>
   <li><strong>Input-box translation</strong>: when you press Alt+I in a text box, the text in that box is sent. Only text fields, multi-line text boxes and editable areas are sent; password, number, date, read-only and disabled fields never are. Without a key, input-box translation sends nothing and never switches to Google.</li>
@@ -614,7 +614,7 @@ footer { color: var(--muted); font-size: .9rem; margin-top: 48px; border-top: 1p
 <p>The developer publishes static files on GitHub Pages (<code>gaopei0924.github.io/cocogo-rules</code>). Cocogo downloads them at these times:</p>
 <ul>
   <li><strong>Subscription rule lists</strong> (three JSON files by default, plus any subscription URLs you add yourself; all of them are downloaded every time): on install; when Cocogo or Chrome is updated, and when the browser starts (in both cases only if more than 24 hours have passed since the last download); when a page opens and there is no local copy of the rules yet; and when you sync rules on the settings page. A subscription URL you add yourself is fetched from that address's server, not from GitHub (see 4.2).</li>
-  <li><strong>Version check</strong> (<code>version.txt</code>): every time you open Cocogo's settings page. The URL carries only a timestamp, to avoid reading a stale cached file.</li>
+  <li><strong>Version check</strong> (<code>version.txt</code>): every time you open Cocogo's settings page. The URL carries only a timestamp, to avoid reading a stale cached file. Starting with version 2.2.2, a copy installed from the Chrome Web Store is updated by Chrome and no longer reads this file; only a copy you installed yourself with "Load unpacked" does.</li>
   <li><strong>Documentation</strong>: when you open the About page in settings, a README file is downloaded from <code>raw.githubusercontent.com</code>.</li>
 </ul>
 <p>These are ordinary file downloads with no page content, identifiers or cookies. GitHub handles the connection records (such as your IP address and User-Agent) under its own <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>; the developer has no access to them.</p>
@@ -632,7 +632,7 @@ footer { color: var(--muted); font-size: .9rem; margin-top: 48px; border-top: 1p
     <tr><td>Sync settings</td><td>Sync URL, user name, sync key and encryption password (not separately encrypted), sync times</td><td>You change them or remove the extension</td></tr>
     <tr><td>Saved-word list</td><td>Words you save</td><td>You delete them or remove the extension</td></tr>
     <tr><td>Interface state</td><td>Position and size of the floating button, translation box and separate translation window, whether you have seen a notice, and so on</td><td>You remove the extension</td></tr>
-    <tr><td>Translation cache</td><td>Original and translated text (the cache key itself contains the original text, plus the first 50 characters of the page description or YouTube video description), subtitle translations (with "AI intelligent punctuation" on, the key includes the YouTube video ID), dictionary results, word suggestions, language detection results, and AI-generated video summaries (with "Enhanced Intelligent Context" on, keyed by video ID). The cache therefore also holds traces of which pages and videos you translated</td><td>Entries expire 7 days after they are written: an expired entry is deleted the next time it is read, and expired entries are also deleted in bulk when the browser starts and when Cocogo updates. You can also clear the cache at any time, set "Whether clear cache" on the "Basic Settings" page to "Clear cache when restarting browser", or remove the extension</td></tr>
+    <tr><td>Translation cache</td><td>Original and translated text (the cache key itself contains the original text, plus the first 50 characters of the page description or YouTube video description), subtitle translations (with "AI intelligent punctuation" on, the key includes the YouTube video ID), dictionary results, word suggestions, language detection results, and AI-generated video summaries (with "Enhanced Intelligent Context" on, keyed by video ID). The cache therefore also holds traces of which pages and videos you translated</td><td>Entries expire 7 days after they are written: an expired entry is deleted the next time it is read, and expired entries are also deleted in bulk when the browser starts and when Cocogo updates. You can also clear the cache at any time, set "Whether clear cache" (in the "Advanced (rarely needed)" section of the "Basic Settings" page) to "Clear cache when restarting browser", or remove the extension</td></tr>
     <tr><td>Pre-upgrade settings backup</td><td>Only for users upgraded from the older settings format; includes keys</td><td>You remove the extension</td></tr>
   </tbody>
 </table>
@@ -705,7 +705,7 @@ footer { color: var(--muted); font-size: .9rem; margin-top: 48px; border-top: 1p
 </section>
 
 <footer>
-  <p>Cocogo 隱私權政策／Cocogo Privacy Policy｜生效日期 Effective date: 2026-12-02</p>
+  <p>Cocogo 隱私權政策／Cocogo Privacy Policy｜生效日期 Effective date: 2026-12-06</p>
 </footer>
 
 </main>
